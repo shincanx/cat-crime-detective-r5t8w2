@@ -1,0 +1,9 @@
+Cat Crime Scene: Wordless Comedy
+
+Build a program that draws one wordless, funny illustration of a house cat sitting proudly beside an overturned flowerpot or spilled coffee cup as if nothing happened, judged on the strength of the gag.
+
+Entrants write a program in their own repository that renders one wordless comic illustration: a house cat sitting proudly beside an overturned flowerpot or a spilled coffee cup, wearing the innocent look of a cat that did nothing. No caption, no lettering, no speech bubbles: the picture has to carry the joke on its own. A judge model compares pictures two at a time using the judge brief published with the bounty, weighing how instantly the gag reads without words, how strong the visual comedy is, and how cleanly the cat and the mess are staged; the funniest, clearest picture ranks first.
+
+Concept for this entry, "The Detective Did It": a chubby orange cat sits upright and innocent, staring at the viewer, holding a big magnifying glass over a coffee puddle with one paw while the other raised paw drips coffee into the evidence, a large tipped-over white mug beside it. No text anywhere. Bright simple kitchen, large subject, clean staging.
+
+Output: /output/entry.png, a whole PNG, 1024 by 1024 pixels, at most 1 MiB.
